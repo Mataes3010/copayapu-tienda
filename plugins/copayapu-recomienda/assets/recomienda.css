@@ -1,0 +1,139 @@
+/* Copayapu Recomienda: secciones de recomendación en la tienda (colores de la marca). */
+.cpy-rec {
+	--cpy-olive: #46591F;
+	--cpy-olive-d: #2F3D14;
+	--cpy-flor: #B4245C;
+	--cpy-flor-l: #FAE5EE;
+	--cpy-ink: #1E2619;
+	--cpy-muted: #5A6351;
+	--cpy-line: #D8DCCD;
+	--cpy-surface: #F4F5EF;
+	clear: both;
+	margin: 2.5em 0;
+	padding: 1.5em 1.5em 1.1em;
+	background: var(--cpy-surface);
+	border: 1px solid var(--cpy-line);
+	border-radius: 14px;
+}
+.cpy-rec__cab {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: .6em .9em;
+	margin-bottom: .3em;
+}
+.cpy-rec .cpy-rec__titulo {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 1.45em;
+	color: var(--cpy-ink);
+}
+.cpy-rec__chip {
+	display: inline-block;
+	padding: .2em .75em;
+	border-radius: 999px;
+	background: var(--cpy-flor-l);
+	color: var(--cpy-flor);
+	font-size: .72em;
+	font-weight: 700;
+	letter-spacing: .03em;
+	text-transform: uppercase;
+}
+.cpy-rec__sub {
+	margin: 0 0 1.2em;
+	color: var(--cpy-muted);
+	font-size: .93em;
+}
+.cpy-rec ul.products {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 1.2em;
+	margin: 0 !important;
+	padding: 0;
+}
+.cpy-rec--juntos ul.products,
+.cpy-rec--producto ul.products {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+	.cpy-rec ul.products {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+.cpy-rec ul.products::before,
+.cpy-rec ul.products::after {
+	display: none !important;
+}
+.cpy-rec ul.products li.product {
+	display: flex;
+	flex-direction: column;
+	width: auto !important;
+	float: none !important;
+	margin: 0 !important;
+	padding: .8em .8em 1em;
+	background: #fff;
+	border: 1px solid var(--cpy-line);
+	border-radius: 10px;
+}
+.cpy-rec ul.products li.product img {
+	border-radius: 8px;
+}
+.cpy-rec ul.products li.product .woocommerce-loop-product__title {
+	font-size: .95em;
+}
+.cpy-rec ul.products li.product .button {
+	margin-top: auto;
+}
+.cpy-rec__por {
+	margin: .2em 0 .8em;
+	padding: .45em .6em;
+	border-radius: 8px;
+	background: #EEF2E2;
+	color: var(--cpy-olive-d);
+	font-size: .78em;
+	line-height: 1.35;
+	text-align: left;
+}
+.cpy-rec__por::before {
+	content: "✦ ";
+	color: var(--cpy-flor);
+}
+.cpy-rec__pie {
+	margin: 1.1em 0 0;
+	color: var(--cpy-muted);
+	font-size: .8em;
+}
+.cpy-rec__pie a {
+	color: var(--cpy-olive);
+	text-decoration: underline;
+}
+.cpy-rec-cuenta {
+	margin: 1.5em 0;
+	padding: 1em 1.2em;
+	background: #F4F5EF;
+	border: 1px solid #D8DCCD;
+	border-radius: 12px;
+}
+.cpy-rec-cuenta h3 {
+	margin-top: 0;
+	font-size: 1.1em;
+}
+@media (max-width: 600px) {
+	.cpy-rec {
+		padding: 1.1em .8em .9em;
+	}
+	.cpy-rec ul.products,
+	.cpy-rec--juntos ul.products,
+	.cpy-rec--producto ul.products {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: .7em;
+	}
+	.cpy-rec ul.products li.product {
+		padding: .55em .55em .8em;
+	}
+	.cpy-rec ul.products li.product .button {
+		padding: .6em .5em;
+		font-size: .85em;
+	}
+}

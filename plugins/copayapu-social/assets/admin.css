@@ -1,0 +1,15 @@
+/* Panel WooCommerce > Marketing social */
+.cpy-soc-admin .cpy-lead { font-size: 14px; color: #3D4636; max-width: 900px; }
+.cpy-soc-admin .cpy-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0 16px; }
+.cpy-soc-admin .cpy-card { background: #fff; border: 1px solid #D8DCCD; border-left: 4px solid #B4245C; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.cpy-soc-admin .cpy-card__t { color: #5A6351; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+.cpy-soc-admin .cpy-card__v { font-size: 22px; color: #1E2619; }
+.cpy-soc-admin .cpy-card__d { color: #5A6351; font-size: 12px; }
+.cpy-soc-admin .cpy-box { background: #fff; border: 1px solid #D8DCCD; border-radius: 8px; padding: 4px 16px 16px; margin: 0 0 16px; }
+.cpy-soc-admin .cpy-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 16px; align-items: start; }
+.cpy-soc-admin .cpy-cols .cpy-box { margin: 0 0 16px; }
+.cpy-soc-admin .cpy-gen label { display: inline-block; margin-right: 12px; }
+.cpy-soc-admin .cpy-link { word-break: break-all; font-size: 12px; }
+.cpy-soc-admin .cpy-def { list-style: disc; margin-left: 20px; }
+.cpy-soc-admin .cpy-mini { margin-top: 8px; }
+.cpy-origen-pedido p { margin-top: 4px; }

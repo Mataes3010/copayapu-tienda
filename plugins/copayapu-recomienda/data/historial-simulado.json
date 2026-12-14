@@ -1,0 +1,1275 @@
+{
+ "nombre": "Historial simulado de entrenamiento",
+ "descripcion": "Canastas simuladas para entrenar el recomendador de Copayapu (negocio ficticio, sin ventas reales). Se generan con semilla fija a partir de seis segmentos de clientes. El modelo las combina con los pedidos reales de la tienda y se pueden desactivar desde WooCommerce > Recomendador.",
+ "semilla": 2026,
+ "segmentos": {
+  "Despensa gourmet": 0.23,
+  "Colación y repostería": 0.22,
+  "Dulces nativos": 0.15,
+  "Regalo tradicional": 0.15,
+  "Canasta de regalo": 0.15,
+  "Regalo corporativo": 0.1
+ },
+ "canastas": [
+  {
+   "id": "S001",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S002",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S003",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S004",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S005",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S006",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S007",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S008",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S009",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S010",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S011",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S012",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S013",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S014",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S015",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S016",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S017",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CVALLE",
+    "CPY-COBRE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S018",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S019",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S020",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S021",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S022",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S023",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S024",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S025",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S026",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-ARROPE",
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S027",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S028",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S029",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S030",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S031",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S032",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S033",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S034",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S035",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S036",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S037",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-CVALLE"
+   ]
+  },
+  {
+   "id": "S038",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S039",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S040",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S041",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S042",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S043",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S044",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500"
+   ]
+  },
+  {
+   "id": "S045",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S046",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S047",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASASM",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S048",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S049",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S050",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S051",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S052",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S053",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S054",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S055",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S056",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S057",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S058",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S059",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S060",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S061",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S062",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S063",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S064",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S065",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S066",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S067",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S068",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S069",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S070",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S071",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S072",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S073",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S074",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S075",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S076",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S077",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S078",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S079",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S080",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S081",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S082",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S083",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S084",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S085",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CVALLE",
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S086",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S087",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S088",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA"
+   ]
+  },
+  {
+   "id": "S089",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S090",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S091",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S092",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S093",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S094",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S095",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S096",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S097",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S098",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-MIEL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S099",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S100",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S101",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S102",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CVALLE",
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S103",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S104",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-COBRE",
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S105",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES",
+    "CPY-CHANAR"
+   ]
+  },
+  {
+   "id": "S106",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE"
+   ]
+  },
+  {
+   "id": "S107",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S108",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S109",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA",
+    "CPY-CVALLE"
+   ]
+  },
+  {
+   "id": "S110",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S111",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S112",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S113",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S114",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S115",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CVALLE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S116",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S117",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S118",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S119",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S120",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S121",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S122",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASASM",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S123",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CVALLE",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S124",
+   "segmento": "Canasta de regalo",
+   "items": [
+    "CPY-CFLORIDO",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S125",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S126",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S127",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S128",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S129",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASASM",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S130",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S131",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S132",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S133",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S134",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-NUECES"
+   ]
+  },
+  {
+   "id": "S135",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S136",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASASM",
+    "CPY-NUECES",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S137",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITUNAS",
+    "CPY-SAL",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S138",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-NUECES",
+    "CPY-ARROPE"
+   ]
+  },
+  {
+   "id": "S139",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S140",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-NUECES",
+    "CPY-MIEL",
+    "CPY-CHANAR"
+   ]
+  },
+  {
+   "id": "S141",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS"
+   ]
+  },
+  {
+   "id": "S142",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S143",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L"
+   ]
+  },
+  {
+   "id": "S144",
+   "segmento": "Regalo corporativo",
+   "items": [
+    "CPY-CFAENA"
+   ]
+  },
+  {
+   "id": "S145",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-ACEITUNAS",
+    "CPY-SAL"
+   ]
+  },
+  {
+   "id": "S146",
+   "segmento": "Regalo tradicional",
+   "items": [
+    "CPY-PAJARETE",
+    "CPY-PASAS",
+    "CPY-COBRE"
+   ]
+  },
+  {
+   "id": "S147",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE1L",
+    "CPY-PASAS"
+   ]
+  },
+  {
+   "id": "S148",
+   "segmento": "Colación y repostería",
+   "items": [
+    "CPY-PASAS",
+    "CPY-PASASM",
+    "CPY-NUECES",
+    "CPY-CHANAR"
+   ]
+  },
+  {
+   "id": "S149",
+   "segmento": "Dulces nativos",
+   "items": [
+    "CPY-CHANAR",
+    "CPY-ARROPE",
+    "CPY-MIEL"
+   ]
+  },
+  {
+   "id": "S150",
+   "segmento": "Despensa gourmet",
+   "items": [
+    "CPY-ACEITE500",
+    "CPY-SAL"
+   ]
+  }
+ ]
+}

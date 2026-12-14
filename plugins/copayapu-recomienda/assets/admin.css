@@ -1,0 +1,30 @@
+/* Panel WooCommerce > Recomendador */
+.cpy-rec-admin .cpy-lead { font-size: 14px; color: #3D4636; max-width: 900px; }
+.cpy-rec-admin .cpy-tab { margin-top: 16px; }
+.cpy-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.cpy-card { background: #fff; border: 1px solid #D8DCCD; border-left: 4px solid #46591F; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.cpy-card__t { color: #5A6351; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+.cpy-card__v { font-size: 22px; color: #1E2619; }
+.cpy-card__d { color: #5A6351; font-size: 12px; }
+.cpy-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 16px; align-items: start; }
+.cpy-box { background: #fff; border: 1px solid #D8DCCD; border-radius: 8px; padding: 4px 16px 16px; margin: 0; }
+.cpy-box legend { padding: 0 4px; }
+fieldset.cpy-box { padding-top: 10px; }
+.cpy-check { display: block; margin: 4px 0; }
+.cpy-bar { display: inline-block; width: 120px; height: 8px; background: #EEF2E2; border-radius: 4px; vertical-align: middle; overflow: hidden; }
+.cpy-bar span { display: block; height: 100%; background: #46591F; }
+.cpy-def { list-style: disc; margin-left: 20px; }
+.cpy-lift { display: inline-block; min-width: 42px; text-align: center; border-radius: 10px; padding: 1px 8px; font-weight: 600; }
+.cpy-alto { background: #46591F; color: #fff; }
+.cpy-medio { background: #DCE3CB; color: #2F3D14; }
+.cpy-bajo { background: #F0F0F0; color: #555; }
+.cpy-matriz-wrap { overflow-x: auto; background: #fff; border: 1px solid #D8DCCD; border-radius: 8px; padding: 8px; }
+.cpy-matriz { border-collapse: collapse; font-size: 11px; }
+.cpy-matriz th, .cpy-matriz td { border: 1px solid #fff; padding: 0; }
+.cpy-matriz thead th { width: 34px; text-align: center; padding: 4px 0; color: #5A6351; }
+.cpy-matriz tbody th { text-align: left; padding: 0 8px; white-space: nowrap; font-weight: 400; color: #1E2619; }
+.cpy-matriz td { width: 34px; height: 26px; text-align: center; }
+.cpy-matriz td.cpy-diag { background: repeating-linear-gradient(45deg, #eee, #eee 3px, #fafafa 3px, #fafafa 6px); }
+.cpy-top td { background: #F4F5EF !important; }
+.cpy-como { background: #fff; border: 1px solid #D8DCCD; border-radius: 8px; padding: 4px 20px 16px; max-width: 980px; }
+.cpy-como code { font-size: 13px; }

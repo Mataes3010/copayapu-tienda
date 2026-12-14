@@ -31,10 +31,10 @@ wp_update_post( [ 'ID' => $home, 'post_content' =>
 $sidebars = get_option( 'sidebars_widgets', [] );
 $texts    = get_option( 'widget_text', [] );
 $blocks = [
-	'footer-1' => [ 'Copayapu, Sabores de Atacama', 'Productos de los valles de Copiapó y del Huasco. Calle Atacama 520, Copiapó. Negocio ficticio creado para la Evaluación N.º 3 de E-Commerce (INACAP).' ],
+	'footer-1' => [ 'Copayapu, Sabores de Atacama', 'Productos de los valles de Copiapó y del Huasco. Calle Atacama 520, Copiapó. Negocio ficticio creado para el proyecto de E-Commerce (INACAP).' ],
 	'footer-2' => [ 'Ayuda', '<a href="/cambios-devoluciones-y-retracto/">Cambios y derecho a retracto (10 días)</a><br><a href="/preguntas-frecuentes/">Preguntas frecuentes</a><br><a href="/canastas-corporativas/">Canastas corporativas</a>' ],
-	'footer-3' => [ 'Legal y privacidad', '<a href="/terminos-y-condiciones/">Términos y condiciones</a><br><a href="/politica-de-privacidad/">Política de privacidad (Ley N.° 21.719)</a><br>Pagos seguros con Webpay Plus y Mercado Pago' ],
-	'footer-4' => [ 'Síguenos', 'Instagram @copayapu.cl<br>Facebook Copayapu<br>TikTok @copayapu<br>WhatsApp +56 9 0000 0000' ],
+	'footer-3' => [ 'Legal y privacidad', '<a href="/terminos-y-condiciones/">Términos y condiciones</a><br><a href="/politica-de-privacidad/">Política de privacidad (Ley N.° 21.719)</a><br>Pagos seguros con Webpay Plus y transferencia bancaria' ],
+	'footer-4' => [ 'Síguenos', 'Etiquétanos con <strong>#SaboresDeAtacama</strong><br>Invita a un amigo: 10 % con el cupón AMIGO10<br>Reseña tu compra y gana 10 % (RESENA10)<br>Consultas por el botón de WhatsApp' ],
 ];
 $n = 100;
 foreach ( $blocks as $sb => [ $title, $text ] ) {

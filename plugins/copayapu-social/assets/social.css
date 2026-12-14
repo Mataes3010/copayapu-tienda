@@ -1,0 +1,120 @@
+/* Copayapu Social: botones para compartir, perfiles y WhatsApp (colores de la marca). */
+:root {
+	--cpy-olive: #46591F;
+	--cpy-olive-d: #2F3D14;
+	--cpy-flor: #B4245C;
+	--cpy-flor-l: #FAE5EE;
+	--cpy-muted: #5A6351;
+	--cpy-line: #D8DCCD;
+	--cpy-surface: #F4F5EF;
+}
+.cpy-ico { display: inline-block; flex: 0 0 auto; vertical-align: middle; }
+
+/* Botones para compartir */
+.cpy-share { margin: 1.2em 0 .4em; }
+.cpy-share__t { display: block; margin-bottom: .45em; font-size: .85em; font-weight: 600; color: var(--cpy-muted); }
+.cpy-share__lista { display: flex; flex-wrap: wrap; gap: .45em; }
+.cpy-share__b,
+.cpy-share__b:visited {
+	display: inline-flex;
+	align-items: center;
+	gap: .4em;
+	padding: .42em .8em;
+	border: 1px solid var(--cpy-line);
+	border-radius: 999px;
+	background: #fff;
+	color: #1E2619;
+	font-size: .82em;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none !important;
+	cursor: pointer;
+	transition: background-color .15s, color .15s, border-color .15s;
+}
+.cpy-share__b:hover,
+.cpy-share__b:focus-visible { color: #fff; border-color: transparent; }
+.cpy-share--whatsapp .cpy-ico { color: #1FA855; }
+.cpy-share--facebook .cpy-ico { color: #1877F2; }
+.cpy-share--pinterest .cpy-ico { color: #E60023; }
+.cpy-share--telegram .cpy-ico { color: #229ED9; }
+.cpy-share--whatsapp:hover { background: #1FA855; }
+.cpy-share--facebook:hover { background: #1877F2; }
+.cpy-share--x:hover { background: #111; }
+.cpy-share--pinterest:hover { background: #E60023; }
+.cpy-share--telegram:hover { background: #229ED9; }
+.cpy-share--copia:hover,
+.cpy-share--nativo:hover,
+.cpy-share__b.is-ok { background: var(--cpy-olive); color: #fff; }
+.cpy-share__b:hover .cpy-ico { color: #fff; }
+.cpy-share__b[hidden] { display: none; }
+
+/* Recuadros en la confirmación y Mi cuenta */
+.cpy-box-social {
+	margin: 1.8em 0;
+	padding: 1.1em 1.3em;
+	background: var(--cpy-surface);
+	border: 1px solid var(--cpy-line);
+	border-radius: 14px;
+}
+.cpy-box-social h2 { margin: 0 0 .4em; font-size: 1.3em; }
+.cpy-referidos { border-left: 5px solid var(--cpy-flor); }
+.cpy-ref-url input { width: 100%; font-family: monospace; font-size: .85em; background: #fff; }
+
+/* Barra superior y pie */
+.cpy-barra { background: var(--cpy-olive-d); color: #EEF2E2; font-size: .82em; }
+.cpy-barra__in {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: .3em 1em;
+	max-width: 66.4989378333em;
+	margin: 0 auto;
+	padding: .45em 2.617924em;
+}
+.cpy-barra strong { color: #fff; }
+.cpy-barra__redes,
+.cpy-pie-redes { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .9em; }
+.cpy-perfil,
+.cpy-perfil:visited { display: inline-flex; align-items: center; gap: .35em; color: inherit; text-decoration: none; }
+.cpy-perfil:hover span { text-decoration: underline; }
+.cpy-barra .cpy-perfil { color: #fff; }
+.cpy-pie-redes {
+	width: 100%;
+	justify-content: center;
+	padding: 1.2em 0 .4em;
+	border-top: 1px solid rgba(255, 255, 255, .15);
+	color: #DCE3CB;
+	font-size: .9em;
+}
+.cpy-pie-redes > span:first-child { font-weight: 700; color: #fff; }
+.cpy-pie-redes .cpy-perfil { color: #fff; }
+
+/* Botón flotante de WhatsApp */
+.cpy-wa,
+.cpy-wa:visited {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 9990;
+	display: inline-flex;
+	align-items: center;
+	gap: .5em;
+	padding: .7em 1em;
+	border-radius: 999px;
+	background: #1FA855;
+	color: #fff !important;
+	font-weight: 700;
+	font-size: .9em;
+	text-decoration: none !important;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, .22);
+}
+.cpy-wa .cpy-ico { width: 22px; height: 22px; }
+.cpy-wa:hover { background: #178C46; }
+
+@media (max-width: 767px) {
+	.cpy-barra__in { justify-content: center; padding: .45em 1em; }
+	.cpy-barra__redes .cpy-perfil span { display: none; }
+	.cpy-wa { right: 12px; bottom: 76px; padding: .8em; } /* sobre la barra inferior móvil de Storefront */
+	.cpy-wa span { display: none; }
+}
